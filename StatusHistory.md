@@ -43,3 +43,17 @@
 ### New documentation (since milestone 1)
 - Started listing security considerations on README
 - Added description of database schema on README
+
+## Final Milestone (22.10.2023)
+The application is ready for evaluation.  
+
+### New operational funcionalities (since milestone 2)
+- User interface is styled with bootstrap
+- Two more static checkers
+    - pyright for type checking
+    - bandit for security checking
+- Rating
+    - can rate functions created by others
+    - average rating per function and per user
+- Searching 
+    - search functions by text match in source code, use case or keywords
